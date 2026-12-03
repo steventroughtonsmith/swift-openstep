@@ -1,0 +1,14 @@
+/build/
+/SDK/
+__pycache__/
+*.pyc
+.DS_Store
+/.local/
+/Private/
+/samples/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

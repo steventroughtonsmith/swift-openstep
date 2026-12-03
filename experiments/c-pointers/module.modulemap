@@ -1,0 +1,4 @@
+module PointerProbe {
+    header "Probe.h"
+    export *
+}

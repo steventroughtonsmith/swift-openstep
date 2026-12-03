@@ -1,0 +1,4 @@
+module OPENSTEPProbe {
+  header "Probe.h"
+  export *
+}
