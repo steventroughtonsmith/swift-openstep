@@ -1,12 +1,16 @@
 # SwiftOPENSTEP
 
-This solution was developed by Codex using GPT-6.1 Sol Medium.
+`This solution was developed by Codex using GPT-6.1 Sol Medium.`
 
 Experimental Swift interoperability with the original Foundation and AppKit
 frameworks on Intel OPENSTEP 4.2. This tree contains the reusable compiler
 adapter, bootstrap library, runtime support, generic examples, and automation
 tools. App projects, artwork, SDK headers, build outputs, and local deployment
 configuration are excluded.
+
+## Screenshots
+
+<img width="1690" height="1266" alt="Screenshot 2026-12-03 at 13 18 42_p" src="https://github.com/user-attachments/assets/58951138-b08c-46e9-9c45-c179156dd6a8" />
 
 ## Agent and developer guides
 
